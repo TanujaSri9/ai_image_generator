@@ -4,7 +4,7 @@ import { Video, Home, Sparkles, RefreshCw, Send, Lock, Download, AlertCircle, Cl
 import { motion, AnimatePresence } from 'framer-motion';
 import axios from 'axios';
 
-const API_BASE = 'http://localhost:8000';
+const API_BASE = '/api';
 
 const VideoGenerator = () => {
     const [prompt, setPrompt] = useState('');

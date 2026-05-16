@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "builds": [
+    {
+      "src": "frontend/package.json",
+      "use": "@vercel/static-build",
+      "config": {
+        "distDir": "dist"
+      }
+    },
+    {
+      "src": "api/*.py",
+      "use": "@vercel/python"
+    }
+  ],
+  "routes": [
+    { "src": "/api/generate", "dest": "/api/generate.py" },
+    { "src": "/api/generate-video", "dest": "/api/generate-video.py" },
+    { "src": "/api/edit", "dest": "/api/edit.py" },
+    { "src": "/(.*)", "dest": "/frontend/$1" }
+  ]
+}

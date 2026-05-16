@@ -4,7 +4,7 @@ import { Sparkles, Edit3, Upload, Download, History, ArrowRight, RefreshCw, Home
 import { motion, AnimatePresence } from 'framer-motion';
 import { Link } from 'react-router-dom';
 
-const API_BASE = 'http://localhost:8000';
+const API_BASE = '/api';
 
 const ImageGenerator = () => {
     const [mode, setMode] = useState(null); // 'generate' or 'edit'
